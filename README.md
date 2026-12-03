@@ -26,6 +26,8 @@ As founder and developer, I am responsible for technical planning, platform conf
 
 Nothin Knew uses a platform-oriented architecture that combines managed services with customized storefront development and centralized operational documentation.
 
+![Nothin Knew System Architecture](./nothin-knew-architecture.svg)
+
 | System Layer | Technology or Service | Responsibility |
 | --- | --- | --- |
 | Presentation | Shopify Horizon, Liquid, HTML, CSS | Customer-facing storefront |
